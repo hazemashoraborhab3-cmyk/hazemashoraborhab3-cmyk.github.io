@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.hazem.myroom",
+        "sha256_cert_fingerprints": ["63:DA:43:EC:BB:F3:BD:AF:9C:58:84:AA:C9:50:76:7E:B8:4E:02:D4:95:74:A8:9B:E6:E9:25:55:B2:2E:40:5F"]
+      }
+    }]
